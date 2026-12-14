@@ -27,3 +27,6 @@ Official references:
 - https://www.cpf.gov.sg/content/dam/web/employer/employer-obligations/documents/jan2027cpfcontributionrates.pdf
 - https://www.cpf.gov.sg/service/article/how-are-my-cpf-contributions-allocated-to-my-cpf-accounts
 - https://www.cpf.gov.sg/service/article/my-special-account-sa-will-be-closed-when-i-turn-age-55-in-the-middle-of-the-year-if-i-have-the-full-retirement-sum-where-does-interest-earned-on-my-sa-before-sa-closure-go-do-i-lose-any-interest-for-the-remaining-months-till-the-end-of-the-year
+
+## V3.8
+47 regression tests including four employment Never combinations; browser testing pending.
