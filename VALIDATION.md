@@ -30,3 +30,8 @@ Official references:
 
 ## V3.8
 47 regression tests including four employment Never combinations; browser testing pending.
+
+## V3.9
+2027 BHS default remains $83,000, per user-supplied December announcement (short link inaccessible). OA 2.5%, SA/MA/RA 4% unchanged; CPF Board confirms 4% floor through 2027. Future rates and BHS growth remain assumptions. Styling and labels only; no financial formula changes. Browser testing pending.
+
+V3.10: neutral editorial CSS and scenario palette; browser visual verification pending.
